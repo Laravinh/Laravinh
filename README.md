@@ -25,13 +25,18 @@ Projeto desenvolvido no Programa Trilhas, utilizando HTML, CSS e JavaScript.
 ### 📚 Atualmente estudando
 
 - Desenvolvimento Front-end
-- JavaScript
-- Estruturação e estilização de páginas web
+- HTML5 e estruturação de páginas web
+- CSS3 e estilização de interfaces
+- JavaScript e lógica de programação
+- Criação e validação de formulários
+- Responsividade e organização de layouts
+- Git e GitHub para versionamento e publicação de projetos
+- Visual Studio Code
 
 ### 📫 Contato
 
-GitHub: [@Laravinh](https://github.com/Laravinh)
-
+- GitHub: [@Laravinh](https://github.com/Laravinh)
+- LinkedIn: [Lara Vitória](https://www.linkedin.com/in/lara-vit%C3%B3ria-aba7b034a/)
 <!--
 **Laravinh/Laravinh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
