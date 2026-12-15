@@ -14,12 +14,10 @@ Atualmente, estou aprendendo e desenvolvendo projetos utilizando tecnologias vol
 
 ### 📂 Projetos
 
-**☕ Café Aurora**
-
+**☕ [Café Aurora](https://laravinh.github.io/meu-portifolio/assets/cafe-aurora/index.html)**  
 Site conceitual de uma cafeteria, desenvolvido com HTML e CSS.
 
-**📝 Formulário com Validação**
-
+**📝 [Formulário com Validação](https://laravinh.github.io/desafio-2-formulario/)**  
 Projeto desenvolvido no Programa Trilhas, utilizando HTML, CSS e JavaScript.
 
 ### 📚 Atualmente estudando
