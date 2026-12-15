@@ -35,4 +35,4 @@ Projeto desenvolvido no Programa Trilhas, utilizando HTML, CSS e JavaScript.
 
 - GitHub: [@Laravinh](https://github.com/Laravinh)
 - LinkedIn: [Lara Vitória](https://www.linkedin.com/in/lara-vit%C3%B3ria-aba7b034a/)
-<- Portfólio: [Acessar meu portfólio](https://laravinh.github.io/meu-portifolio/)
+- Portfólio: [Acessar meu portfólio](https://laravinh.github.io/meu-portifolio/)
