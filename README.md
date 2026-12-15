@@ -35,7 +35,7 @@ Projeto desenvolvido no Programa Trilhas, utilizando HTML, CSS e JavaScript.
 
 - GitHub: [@Laravinh](https://github.com/Laravinh)
 - LinkedIn: [Lara Vitória](https://www.linkedin.com/in/lara-vit%C3%B3ria-aba7b034a/)
-<!--
+<- Portfólio: [Acessar meu portfólio](https://laravinh.github.io/meu-portifolio/)!--
 **Laravinh/Laravinh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
